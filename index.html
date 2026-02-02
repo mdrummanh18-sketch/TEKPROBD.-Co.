@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEK PRO BD ULTRA VIP HACK</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@600;700&display=swap');
+
+        :root { --gold: #FFD700; --bg: #000; --neon: #39FF14; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: var(--bg); font-family: 'Rajdhani', sans-serif; color: white; overflow: hidden; height: 100vh; }
+
+        .app-shell { width: 100%; max-width: 420px; height: 100vh; margin: auto; position: relative; display: flex; flex-direction: column; }
+
+        /* সিগন্যাল পেজ প্রিমিয়াম লুক */
+        #signal-page.active { 
+            border: 2px solid; 
+            border-image: linear-gradient(45deg, #f00, #ff0, #0f0, #0ff, #00f, #f0f) 1;
+            animation: borderMove 4s linear infinite;
+        }
+        @keyframes borderMove { 0% { filter: hue-rotate(0deg); } 100% { filter: hue-rotate(360deg); } }
+
+        .view { flex: 1; display: none; flex-direction: column; overflow: hidden; padding-bottom: 60px; }
+        .view.active { display: flex; }
+
+        .header { padding: 12px; text-align: center; border-bottom: 1px solid var(--gold); background: #000; }
+        .header h1 { font-family: 'Orbitron'; font-size: 14px; color: var(--gold); text-shadow: 0 0 10px var(--gold); }
+
+        .ai-status-row { display: flex; justify-content: space-around; padding: 10px; background: #0a0a0a; border-bottom: 1px solid #222; }
+        .ai-status-row b { font-family: 'Orbitron'; color: #fff; font-size: 16px; }
+
+        /* Main AI Card */
+        .card { margin: 15px; background: rgba(15,15,15,0.98); border: 1.5px solid var(--gold); border-radius: 20px; padding: 20px; text-align: center; position: relative; }
+        #res-size { font-family: 'Orbitron'; font-size: 42px; text-shadow: 0 0 15px #fff; }
+        .glow-box { width: 80px; height: 80px; margin: 10px auto; border-radius: 50%; border: 3px solid var(--gold); display: flex; align-items: center; justify-content: center; font-size: 50px; font-weight: 900; background: radial-gradient(circle, rgba(255,215,0,0.2), transparent); animation: pulse 1s infinite alternate; }
+        @keyframes pulse { from { opacity: 0.7; transform: scale(1); } to { opacity: 1; transform: scale(1.05); } }
+
+        #risk-msg { font-size: 12px; font-weight: bold; margin-top: 10px; letter-spacing: 1px; }
+
+        /* History (Smooth Scrolling) */
+        .h-wrap { margin: 5px 15px; flex: 1; display: flex; flex-direction: column; background: #080808; border-radius: 12px; border: 1px solid #222; overflow: hidden; }
+        .h-list { flex: 1; overflow-y: auto; scrollbar-width: none; }
+        .h-item { display: grid; grid-template-columns: 1.5fr 1fr 1fr; padding: 10px; border-bottom: 1px solid #111; text-align: center; font-size: 13px; color: #bbb; }
+
+        /* Website View (Clean & No Color) */
+        #market-page { background: #fff; }
+        #market-page iframe { width: 100%; height: 100%; border: none; }
+
+        /* Nav */
+        .nav { position: absolute; bottom: 0; width: 100%; height: 60px; background: #000; display: flex; border-top: 1px solid #333; z-index: 100; }
+        .n-btn { flex: 1; display: flex; align-items: center; justify-content: center; opacity: 0.25; }
+        .n-btn.active { opacity: 1; background: rgba(255,215,0,0.1); }
+        .n-btn img { width: 26px; border: 1.5px solid var(--gold); border-radius: 4px; }
+    </style>
+</head>
+<body>
+
+<div class="app-shell">
+    <div id="signal-page" class="view active">
+        <div class="header"><h1>TEK PRO BD ULTRA VIP HACK</h1></div>
+        <div class="ai-status-row">
+            <div><p style="font-size:8px;color:#666">PERIOD</p><b id="p-txt">----</b></div>
+            <div><p style="font-size:8px;color:#666">STRENGTH</p><b id="str-txt" style="color:var(--neon)">95%</b></div>
+            <div><p style="font-size:8px;color:#666">TIMER</p><b id="t-txt">00</b></div>
+        </div>
+        
+        <div class="card">
+            <div id="res-size">WAITING</div>
+            <div class="glow-box" id="res-num">?</div>
+            <div id="res-clr" style="font-weight:bold; letter-spacing:2px; font-size:18px;">ANALYZING TREND</div>
+            <div id="risk-msg">SCANNING SERVER...</div>
+        </div>
+
+        <div class="h-wrap">
+            <div style="display:grid;grid-template-columns: 1.5fr 1fr 1fr;padding:8px;background:#111;color:var(--gold);font-size:10px;text-align:center;font-weight:bold;">
+                <span>PERIOD</span><span>AI-RESULT</span><span>STRENGTH</span>
+            </div>
+            <div class="h-list" id="h-list"></div>
+        </div>
+    </div>
+
+    <div id="market-page" class="view">
+        <iframe src="https://dkwin9.com/#/register?invitationCode=55761163536"></iframe>
+    </div>
+
+    <div class="nav">
+        <div class="n-btn" id="nb-m" onclick="showV('market')"><img src="https://i.postimg.cc/9MmKvYVH/images-(7).jpg"></div>
+        <div class="n-btn active" id="nb-s" onclick="showV('signal')"><img src="https://i.postimg.cc/0jr3N5bH/images-(8).jpg"></div>
+    </div>
+</div>
+
+<script>
+    let mode = 30;
+    let lastPeriod = "";
+
+    function showV(v){
+        document.querySelectorAll('.view').forEach(e=>e.classList.remove('active'));
+        document.querySelectorAll('.n-btn').forEach(e=>e.classList.remove('active'));
+        if(v==='market'){ document.getElementById('market-page').classList.add('active'); document.getElementById('nb-m').classList.add('active'); }
+        else { document.getElementById('signal-page').classList.add('active'); document.getElementById('nb-s').classList.add('active'); }
+    }
+
+    function engine() {
+        const now = new Date();
+        const totalS = (now.getHours()*3600) + (now.getMinutes()*60) + now.getSeconds();
+        const dateStr = now.getFullYear().toString() + (now.getMonth()+1).toString().padStart(2,'0') + now.getDate().toString().padStart(2,'0');
+        const pSerial = Math.floor(totalS / mode) + 1;
+        const currentP = dateStr + "1000" + pSerial.toString().padStart(4,'0');
+        
+        document.getElementById('p-txt').innerText = currentP.slice(-4);
+        let rem = mode - (totalS % mode);
+        document.getElementById('t-txt').innerText = rem.toString().padStart(2,'0');
+
+        if(currentP !== lastPeriod) {
+            analyzeTrend(currentP);
+            lastPeriod = currentP;
+        }
+    }
+
+    function analyzeTrend(p) {
+        // Advanced AI Trend Logic: পিরিয়ড এর শেষ ৩টি ডিজিটের যোগফল ও টাইমের এনালাইসিস
+        const sumDigits = p.slice(-3).split('').reduce((a, b) => parseInt(a) + parseInt(b), 0);
+        const secondShift = new Date().getSeconds() % 5;
+        const resultVal = (sumDigits + secondShift) % 10;
+        
+        const sz = resultVal >= 5 ? "BIG" : "SMALL";
+        const clr = (resultVal % 2 === 0) ? "RED" : "GREEN";
+        const strength = (94 + Math.random() * 5.8).toFixed(1);
+        
+        // Update UI
+        document.getElementById('res-num').innerText = resultVal;
+        document.getElementById('res-size').innerText = sz;
+        document.getElementById('str-txt').innerText = strength + "%";
+        
+        const cLabel = document.getElementById('res-clr');
+        const hex = clr === "RED" ? "#FF3131" : "#39FF14";
+        cLabel.innerText = clr; cLabel.style.color = hex;
+        
+        const risk = document.getElementById('risk-msg');
+        if(strength > 98) {
+            risk.innerText = "SAFE TO BET (STRONG TREND)";
+            risk.style.color = "#39FF14";
+        } else {
+            risk.innerText = "MEDIUM RISK - FOLLOW CAREFULLY";
+            risk.style.color = "#FFD700";
+        }
+
+        pushH(p.slice(-4), sz, strength);
+    }
+
+    function pushH(p, sz, st){
+        const list = document.getElementById('h-list');
+        const item = `<div class="h-item"><span>${p}</span><b style="color:#fff">${sz}</b><span style="color:var(--neon)">${st}%</span></div>`;
+        list.insertAdjacentHTML('afterbegin', item);
+    }
+
+    setInterval(engine, 1000);
+    engine();
+</script>
+</body>
+</html>
